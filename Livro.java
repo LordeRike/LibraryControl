@@ -19,4 +19,13 @@ public class Livro {
         System.out.println("== Nº Paginas: "+paginas+" ==");
     }
 
+    public void emprestar() {
+        if (disponivel) {
+            disponivel = false;
+            System.out.println("Livro emprestado");
+        } else {
+            System.out.println("Livro não disponível");
+        }
+    }
+
 }
